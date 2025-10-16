@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS Tutorial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">CSS Mastery - Advanced</h1>
+                <button class="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#grid">CSS Grid</a></li>
+                    <li><a href="#media">Media Queries</a></li>
+                    <li><a href="#custom">Custom Properties</a></li>
+                    <li><a href="#animations">Keyframe Animations</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="grid" class="tutorial-section">
+            <h2>CSS Grid</h2>
+            <p>Create complex layouts with CSS Grid. Define rows and columns, and place items precisely.</p>
+            <div class="code-example">
+                <pre><code class="language-css">.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 10px;
+}
+
+.grid-item {
+    background-color: lightblue;
+    padding: 20px;
+}</code></pre>
+                <button class="copy-btn" data-code=".grid-layout {\n    display: grid;\n    grid-template-columns: 1fr 2fr 1fr;\n    grid-template-rows: auto auto;\n    gap: 10px;\n}\n\n.grid-item {\n    background-color: lightblue;\n    padding: 20px;\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="grid-layout">
+                    <div class="grid-item">Header</div>
+                    <div class="grid-item">Sidebar</div>
+                    <div class="grid-item">Main Content</div>
+                    <div class="grid-item">Footer</div>
+                </div>
+            </div>
+            <button class="toggle-btn" data-target=".grid-layout" data-class="grid-layout">Apply Grid</button>
+        </section>
+
+        <section id="media" class="tutorial-section">
+            <h2>Media Queries</h2>
+            <p>Use media queries to create responsive designs that adapt to different screen sizes.</p>
+            <div class="code-example">
+                <pre><code class="language-css">@media (max-width: 768px) {
+    .responsive-card {
+        flex-direction: column;
+    }
+}
+
+.responsive-card {
+    display: flex;
+    justify-content: space-between;
+}</code></pre>
+                <button class="copy-btn" data-code="@media (max-width: 768px) {\n    .responsive-card {\n        flex-direction: column;\n    }\n}\n\n.responsive-card {\n    display: flex;\n    justify-content: space-between;\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="responsive-card">
+                    <div>Card 1</div>
+                    <div>Card 2</div>
+                    <div>Card 3</div>
+                </div>
+            </div>
+            <button class="toggle-btn" data-target=".responsive-card" data-class="responsive-card">Apply Responsive</button>
+        </section>
+
+        <section id="custom" class="tutorial-section">
+            <h2>Custom Properties (CSS Variables)</h2>
+            <p>Define reusable values with custom properties for easier maintenance and theming.</p>
+            <div class="code-example">
+                <pre><code class="language-css">:root {
+    --primary-color: #007bff;
+    --font-size: 16px;
+}
+
+.custom-element {
+    color: var(--primary-color);
+    font-size: var(--font-size);
+}</code></pre>
+                <button class="copy-btn" data-code=":root {\n    --primary-color: #007bff;\n    --font-size: 16px;\n}\n\n.custom-element {\n    color: var(--primary-color);\n    font-size: var(--font-size);\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="custom-element">This uses custom properties.</div>
+            </div>
+            <button class="toggle-btn" data-target=".custom-element" data-class="custom-element">Apply Custom Properties</button>
+        </section>
+
+        <section id="animations" class="tutorial-section">
+            <h2>Keyframe Animations</h2>
+            <p>Create complex animations with @keyframes for smooth, controlled motion.</p>
+            <div class="code-example">
+                <pre><code class="language-css">@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.animation-play {
+    animation: slideIn 1s ease-out;
+}</code></pre>
+                <button class="copy-btn" data-code="@keyframes slideIn {\n    from {\n        transform: translateX(-100%);\n        opacity: 0;\n    }\n    to {\n        transform: translateX(0);\n        opacity: 1;\n    }\n}\n\n.animation-play {\n    animation: slideIn 1s ease-out;\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="animation-play">Animated element</div>
+            </div>
+            <button class="toggle-btn" data-target=".animation-play" data-class="animation-play">Play Animation</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 CSS Mastery. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="index.html">Back to Dashboard</a></li>
+                <li><a href="intermediate.html">Previous: Intermediate</a></li>
+                <li><a href="expert.html">Next: Expert</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

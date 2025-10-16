@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner CSS Tutorial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">CSS Mastery - Beginner</h1>
+                <button class="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#selectors">Selectors</a></li>
+                    <li><a href="#properties">Basic Properties</a></li>
+                    <li><a href="#box-model">Box Model</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="selectors" class="tutorial-section">
+            <h2>CSS Selectors</h2>
+            <p>Select elements to apply styles. Type selectors target HTML tags, class selectors use '.', ID selectors use '#'.</p>
+            <div class="code-example">
+                <pre><code class="language-css">/* Type selector */
+p {
+    color: blue;
+}
+
+/* Class selector */
+.highlight {
+    background-color: yellow;
+}
+
+/* ID selector */
+#unique {
+    font-size: 20px;
+}</code></pre>
+                <button class="copy-btn" data-code="/* Type selector */\np {\n    color: blue;\n}\n\n/* Class selector */\n.highlight {\n    background-color: yellow;\n}\n\n/* ID selector */\n#unique {\n    font-size: 20px;\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <p>This is a paragraph with <span class="highlight">highlighted text</span>.</p>
+                <p id="unique">This is a unique paragraph.</p>
+            </div>
+            <button class="toggle-btn" data-target=".highlight" data-class="highlight">Toggle Highlight</button>
+        </section>
+
+        <section id="properties" class="tutorial-section">
+            <h2>Basic Properties</h2>
+            <p>Control color, background, font size, and more with basic CSS properties.</p>
+            <div class="code-example">
+                <pre><code class="language-css">.example {
+    color: red;
+    background-color: lightgray;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}</code></pre>
+                <button class="copy-btn" data-code=".example {\n    color: red;\n    background-color: lightgray;\n    font-size: 18px;\n    font-family: Arial, sans-serif;\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="example">Example text with basic styles.</div>
+            </div>
+            <button class="toggle-btn" data-target=".example" data-class="example">Apply Styles</button>
+        </section>
+
+        <section id="box-model" class="tutorial-section">
+            <h2>The Box Model</h2>
+            <p>Every element is a box with content, padding, border, and margin.</p>
+            <div class="code-example">
+                <pre><code class="language-css">.box {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 10px;
+}</code></pre>
+                <button class="copy-btn" data-code=".box {\n    width: 200px;\n    height: 100px;\n    padding: 20px;\n    border: 2px solid black;\n    margin: 10px;\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="box">Content inside the box.</div>
+            </div>
+            <button class="toggle-btn" data-target=".box" data-class="box">Show Box Model</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 CSS Mastery. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="index.html">Back to Dashboard</a></li>
+                <li><a href="intermediate.html">Next: Intermediate</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

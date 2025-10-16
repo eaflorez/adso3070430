@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Tutorial Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">CSS Mastery</h1>
+                <button class="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="beginner.html">Beginner</a></li>
+                    <li><a href="intermediate.html">Intermediate</a></li>
+                    <li><a href="advanced.html">Advanced</a></li>
+                    <li><a href="expert.html">Expert</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to CSS Mastery</h2>
+                <p>Master Cascading Style Sheets through interactive tutorials designed for all skill levels. From basic selectors to advanced animations, build your CSS expertise step by step.</p>
+                <div class="cta-buttons">
+                    <a href="beginner.html" class="btn btn-primary">Start Learning</a>
+                    <button class="btn btn-secondary theme-toggle" aria-label="Toggle theme">Toggle Theme</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="overview">
+            <h3>Tutorial Structure</h3>
+            <div class="levels-grid">
+                <div class="level-card">
+                    <h4>Beginner</h4>
+                    <p>Learn the fundamentals: selectors, properties, and the box model.</p>
+                    <a href="beginner.html" class="btn btn-outline">Explore</a>
+                </div>
+                <div class="level-card">
+                    <h4>Intermediate</h4>
+                    <p>Dive into pseudo-classes, Flexbox, and smooth transitions.</p>
+                    <a href="intermediate.html" class="btn btn-outline">Explore</a>
+                </div>
+                <div class="level-card">
+                    <h4>Advanced</h4>
+                    <p>Master CSS Grid, responsive design, and keyframe animations.</p>
+                    <a href="advanced.html" class="btn btn-outline">Explore</a>
+                </div>
+                <div class="level-card">
+                    <h4>Expert</h4>
+                    <p>Optimize performance and integrate with preprocessors.</p>
+                    <a href="expert.html" class="btn btn-outline">Explore</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 CSS Mastery. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#credits">Credits</a></li>
+                <li><a href="index.html">Back to Dashboard</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

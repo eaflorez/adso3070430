@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>INTERNACIONALES SAS • Administración de Empresas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="header__title">MENÚ ROL ADMINISTRATIVO (CRISTINA)</h1>
+        <nav class="actions">
+          <button class="btn btn--primary">crear nueva empresa</button>
+          <button class="btn btn--neutral">actualizar datos</button>
+          <button class="btn btn--neutral">ver detalle de asociados</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main">
+      <section class="card">
+        <form class="form" novalidate>
+          <!-- GRID 12 columnas / mobile-first -->
+          <div class="grid">
+            <!-- Razón social -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">razón social</span>
+              <input class="input" type="text" />
+            </label>
+
+            <!-- Representante legal -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">Representante Legal <small>(gerente)</small></span>
+              <input class="input" type="text" />
+            </label>
+
+            <!-- NIT + DV -->
+            <div class="field col-12 col-lg-4">
+              <span class="label">NIT</span>
+              <div class="nit">
+                <input class="input" type="text" aria-label="NIT" />
+                <span class="nit__sep">-</span>
+                <input class="input input--dv" type="text" inputmode="numeric" aria-label="dígito de verificación" />
+              </div>
+            </div>
+
+            <!-- Correo rep legal -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">correo electrónico representante legal</span>
+              <input class="input" type="email" />
+            </label>
+
+            <!-- Dirección -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">Dirección</span>
+              <input class="input" type="text" />
+            </label>
+
+            <!-- Ciudad -->
+            <label class="field col-12 col-md-6 col-lg-2">
+              <span class="label">ciudad</span>
+              <select class="select">
+                <option value="Bucaramanga">Bucaramanga</option>
+                <option value="Bogotá">Bogotá</option>
+                <option value="Medellín">Medellín</option>
+                <option value="Cali">Cali</option>
+              </select>
+            </label>
+
+            <!-- Agencias -->
+            <label class="field col-12 col-md-6 col-lg-2">
+              <span class="label">Número de agencias / sucursales</span>
+              <input class="input" type="number" min="0" value="1" />
+            </label>
+
+            <!-- Encargado operaciones -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">Encargado de operaciones</span>
+              <input class="input" type="text" />
+            </label>
+
+            <!-- Correo encargado operaciones -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">correo electrónico encargado de operaciones</span>
+              <input class="input" type="email" />
+            </label>
+
+            <!-- Fecha vinculación -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">Fecha de vinculación</span>
+              <input class="input" type="date" />
+            </label>
+
+            <!-- Encargado BASC -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">Encargado de Sistemas BASC</span>
+              <input class="input" type="text" />
+            </label>
+
+            <!-- Correo BASC -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">correo electrónico encargado de sistema BASC</span>
+              <input class="input" type="email" />
+            </label>
+
+            <!-- Encargado TH -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">Encargado de TH</span>
+              <input class="input" type="text" />
+            </label>
+
+            <!-- Correo TH -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">correo electrónico encargado de TH</span>
+              <input class="input" type="email" />
+            </label>
+
+            <!-- Sector económico -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">Sector económico</span>
+              <select class="select">
+                <option>seleccione..</option>
+                <option>Manufactura</option>
+                <option>Servicios</option>
+                <option>Comercio</option>
+                <option>Logística</option>
+              </select>
+            </label>
+
+            <!-- Estándar aplicable -->
+            <label class="field col-12 col-md-6 col-lg-4">
+              <span class="label">Estándar aplicable</span>
+              <select class="select">
+                <option>los entrega ramón</option>
+                <option>ISO 9001</option>
+                <option>ISO 28000</option>
+                <option>BASC</option>
+              </select>
+            </label>
+
+            <!-- CTA -->
+            <div class="col-12 form__actions">
+              <button class="btn btn--primary btn--wide">crear</button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
+

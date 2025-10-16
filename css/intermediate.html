@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate CSS Tutorial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">CSS Mastery - Intermediate</h1>
+                <button class="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#pseudo">Pseudo-classes</a></li>
+                    <li><a href="#combinators">Combinators</a></li>
+                    <li><a href="#flexbox">Flexbox</a></li>
+                    <li><a href="#transitions">Transitions & Transforms</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="pseudo" class="tutorial-section">
+            <h2>Pseudo-classes</h2>
+            <p>Target elements in specific states, like :hover for mouse over or :nth-child for specific children.</p>
+            <div class="code-example">
+                <pre><code class="language-css">button:hover {
+    background-color: blue;
+}
+
+li:nth-child(odd) {
+    background-color: lightgray;
+}</code></pre>
+                <button class="copy-btn" data-code="button:hover {\n    background-color: blue;\n}\n\nli:nth-child(odd) {\n    background-color: lightgray;\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <ul>
+                    <li>Item 1</li>
+                    <li>Item 2</li>
+                    <li>Item 3</li>
+                </ul>
+                <button>Hover me</button>
+            </div>
+        </section>
+
+        <section id="combinators" class="tutorial-section">
+            <h2>Combinators</h2>
+            <p>Use combinators like descendant (space), child (>), adjacent sibling (+), and general sibling (~) to select elements based on relationships.</p>
+            <div class="code-example">
+                <pre><code class="language-css">div p {
+    color: green; /* Descendant */
+}
+
+ul > li {
+    list-style-type: square; /* Child */
+}
+
+h2 + p {
+    font-weight: bold; /* Adjacent sibling */
+}</code></pre>
+                <button class="copy-btn" data-code="div p {\n    color: green; /* Descendant */\n}\n\nul > li {\n    list-style-type: square; /* Child */\n}\n\nh2 + p {\n    font-weight: bold; /* Adjacent sibling */\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div>
+                    <h2>Title</h2>
+                    <p>This paragraph is adjacent to the h2.</p>
+                    <p>This is another paragraph.</p>
+                    <ul>
+                        <li>Child item</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="flexbox" class="tutorial-section">
+            <h2>Flexbox Layout</h2>
+            <p>Create flexible layouts with display: flex. Use justify-content and align-items for alignment.</p>
+            <div class="code-example">
+                <pre><code class="language-css">.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flex-item {
+    flex: 1;
+}</code></pre>
+                <button class="copy-btn" data-code=".flex-container {\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n}\n\n.flex-item {\n    flex: 1;\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="flex-container">
+                    <div class="flex-item">Item 1</div>
+                    <div class="flex-item">Item 2</div>
+                    <div class="flex-item">Item 3</div>
+                </div>
+            </div>
+            <button class="toggle-btn" data-target=".flex-container" data-class="flex-container">Apply Flexbox</button>
+        </section>
+
+        <section id="transitions" class="tutorial-section">
+            <h2>Transitions & Transforms</h2>
+            <p>Add smooth transitions between states and transform elements with scale, rotate, etc.</p>
+            <div class="code-example">
+                <pre><code class="language-css">.transition-effect {
+    transition: transform 0.3s ease;
+}
+
+.transition-effect:hover {
+    transform: scale(1.1) rotate(5deg);
+}</code></pre>
+                <button class="copy-btn" data-code=".transition-effect {\n    transition: transform 0.3s ease;\n}\n\n.transition-effect:hover {\n    transform: scale(1.1) rotate(5deg);\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="transition-effect">Hover for effect</div>
+            </div>
+            <button class="toggle-btn" data-target=".transition-effect" data-class="transition-effect">Enable Transition</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 CSS Mastery. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="index.html">Back to Dashboard</a></li>
+                <li><a href="beginner.html">Previous: Beginner</a></li>
+                <li><a href="advanced.html">Next: Advanced</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

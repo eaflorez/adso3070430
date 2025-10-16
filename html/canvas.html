@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Subida de archivos con arrastrar y soltar</title>
+  <style>
+    #dropzone {
+      width: 300px;
+      height: 150px;
+      border: 2px dashed #666;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #555;
+      font-family: Arial, sans-serif;
+      margin-top: 20px;
+    }
+    #dropzone.hover {
+      border-color: #009578;
+      background-color: #f0fff0;
+    }
+  </style>
+</head>
+<body>
+  <h2>Subida de archivos</h2>
+  
+  <!-- Input normal (por si prefieren) -->
+  <input type="file" id="fileInput" multiple>
+
+  <!-- Zona para arrastrar -->
+  <div id="dropzone">Arrastra tus archivos aquí</div>
+
+  <script>
+    const dropzone = document.getElementById("dropzone");
+
+    dropzone.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      dropzone.classList.add("hover");
+    });
+
+    dropzone.addEventListener("dragleave", () => {
+      dropzone.classList.remove("hover");
+    });
+
+    dropzone.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dropzone.classList.remove("hover");
+
+      const files = e.dataTransfer.files;
+      console.log("Archivos recibidos:", files);
+
+      // Aquí podrías mostrarlos o subirlos a un servidor
+      for (let file of files) {
+        alert(`Archivo: ${file.name} (${file.type}), tamaño: ${file.size} bytes`);
+      }
+    });
+  </script>
+</body>
+</html>

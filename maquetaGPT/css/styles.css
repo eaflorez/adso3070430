@@ -1,0 +1,72 @@
+/* =====================================================
+   INTERNACIONALES SAS – UI Base (mockup 1, revisión)
+   Enfoque mobile-first + grid 12 columnas
+   ===================================================== */
+
+:root {
+  /* Colores */
+  --bg: #f8f9fb;
+  --surface: #ffffff;
+  --text: #101827;
+  --muted: #6b7280;
+  --primary: #0f172a;   /* Botón oscuro */
+  --primary-600: #0b1224;
+  --line: #e5e7eb;
+  --focus: #93c5fd;
+
+  /* Dimensiones */
+  --radius: 10px;
+  --container: 1120px;
+  --s-8: 8px; --s-12: 12px; --s-16: 16px; --s-20: 20px; --s-24: 24px; --s-32: 32px;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--s-16); }
+
+/* Header */
+.header { padding-block: var(--s-16); text-align: center; }
+.header__title { margin: 0 0 var(--s-12) 0; font-size: 14px; font-weight: 700; }
+.actions { display: flex; gap: var(--s-12); justify-content: center; flex-wrap: wrap; }
+
+/* Botones */
+.btn { height: 40px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: #fff; color: var(--text); font-weight: 600; cursor: pointer; }
+.btn--neutral { background: #fff; }
+.btn--primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+.btn--primary:hover { background: var(--primary-600); }
+.btn--wide { width: 170px; height: 44px; }
+
+/* Main/Card */
+.main { padding-bottom: var(--s-24); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: var(--s-20); box-shadow: 0 1px 2px rgba(16,24,40,0.06); }
+
+/* Campos */
+.field { display: flex; flex-direction: column; gap: 6px; }
+.label { font-size: 12px; color: var(--muted); }
+.input, .select { width: 100%; height: 38px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.input:focus, .select:focus { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+/* NIT + DV */
+.nit { display: grid; grid-template-columns: 1fr auto 64px; gap: 8px; align-items: center; }
+.nit__sep { opacity: .5; }
+.input--dv { text-align: center; }
+
+/* Grid 12 columnas – mobile-first */
+.grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+
+/* Spans por breakpoint */
+.col-12 { grid-column: span 12; }
+.col-md-6 { grid-column: span 12; }
+.col-lg-2, .col-lg-4 { grid-column: span 12; }
+
+@media (min-width: 640px) {
+  .col-md-6 { grid-column: span 6; }
+}
+@media (min-width: 1024px) {
+  .col-lg-2 { grid-column: span 2; }
+  .col-lg-4 { grid-column: span 4; }
+}
+
+/* Acciones del formulario */
+.form__actions { margin-top: var(--s-12); display: flex; justify-content: flex-start; }

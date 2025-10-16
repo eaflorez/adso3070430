@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+class Cancion {
+    constructor(artista, titulo) {
+        this.artista = artista;
+        this.titulo = titulo;
+    }
+}
+
+class Persona {
+    constructor(nombre, cedula, fechaNacimiento, correo, ciudadResidencia, ciudadOrigen) {
+        this.nombre = nombre;
+        this.cedula = cedula;
+        this.fechaNacimiento = fechaNacimiento;
+        this.correo = correo;
+        this.ciudadResidencia = ciudadResidencia;
+        this.ciudadOrigen = ciudadOrigen;
+        this.cancionesFavoritas = [];
+    }
+
+    agregarCancion(cancion) {
+        if (this.cancionesFavoritas.length < 3) {
+            this.cancionesFavoritas.push(cancion);
+        } else {
+            console.log("Ya tiene registradas 3 canciones favoritas.");
+        }
+    }
+
+    mostrarInformacion() {
+        console.log(`Nombre: ${this.nombre}`);
+        console.log(`Cédula: ${this.cedula}`);
+        console.log(`Fecha de nacimiento: ${this.fechaNacimiento}`);
+        console.log(`Correo electrónico: ${this.correo}`);
+        console.log(`Ciudad de residencia: ${this.ciudadResidencia}`);
+        console.log(`Ciudad de origen: ${this.ciudadOrigen}`);
+        console.log("Canciones favoritas:");
+        this.cancionesFavoritas.forEach((c, i) => {
+            console.log(`  ${i + 1}. ${c.artista} - ${c.titulo}`);
+        });
+    }
+}
+
+const personas = [];
+
+function agregarPersona() {
+    if (personas.length >= 6) {
+        alert("Ya se han registrado las 6 personas permitidas.");
+        return;
+    }
+
+    const nombre = prompt("Nombre:");
+    const cedula = prompt("Cédula:");
+    const fechaNacimiento = prompt("Fecha de nacimiento (AAAA-MM-DD):");
+    const correo = prompt("Correo electrónico:");
+    const ciudadResidencia = prompt("Ciudad de residencia:");
+    const ciudadOrigen = prompt("Ciudad de origen:");
+
+    const persona = new Persona(nombre, cedula, fechaNacimiento, correo, ciudadResidencia, ciudadOrigen);
+
+    for (let i = 1; i <= 3; i++) {
+        const artista = prompt(`Artista ${i} (dejar en blanco para omitir):`);
+        const titulo = prompt(`Título de la canción ${i} (dejar en blanco para omitir):`);
+
+        if (artista && titulo) {
+            persona.agregarCancion(new Cancion(artista, titulo));
+        }
+    }
+
+    personas.push(persona);
+    alert("Persona agregada con éxito.");
+}
+
+function mostrarPersona() {
+    const indice = parseInt(prompt(`Ingrese la posición (0 a ${personas.length - 1}):`));
+    if (isNaN(indice) || indice < 0 || indice >= personas.length) {
+        alert("Índice no válido.");
+    } else {
+        alert(personas[indice].mostrarInformacion());
+    }
+}
+
+function menu() {
+    let opcion = "";
+    do {
+        opcion = prompt(
+            "MENÚ\n" +
+            "1. Agregar persona\n" +
+            "2. Mostrar persona por posición\n" +
+            "3. Salir\n" +
+            "Seleccione una opción:"
+        );
+
+        switch (opcion) {
+            case "1":
+                agregarPersona();
+                break;
+            case "2":
+                mostrarPersona();
+                break;
+            case "3":
+                alert("Saliendo...");
+                break;
+            default:
+                alert("Opción no válida.");
+        }
+    } while (opcion !== "3");
+}
+
+menu();
+
+    </script>
+</body>
+</html>

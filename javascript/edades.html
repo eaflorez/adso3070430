@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+let edades=[];
+let cantidadmenoresedad = 0;
+let cantidadmayoresedad = 0;
+let cantidadadultosmayores = 0;
+let edadmasalta;
+let edadmasbaja;
+let promedioedad;
+let suma_edades=0;
+let totaledades = 10;
+
+for (let i= 0; i<totaledades; i++)
+{
+let una_edad
+do
+{ una_edad= prompt("Ingrese una edad");
+
+    if (una_edad<1||una_edad>120)
+    {console.log("no es una edad válidad, ingrese un número entre 1 y 120");}
+    }while (una_edad<1||una_edad>120)
+    edades[i]= una_edad;
+if (edades[i]<18)
+{cantidadmenoresedad = cantidadmenoresedad + 1 ;}
+else 
+    {
+            if(edades[i]<60)
+                            {cantidadmayoresedad++;}
+            else
+                            {cantidadadultosmayores++;}
+
+    }
+
+}
+
+console.log("# menores de edad: "+cantidadmenoresedad);
+console.log("# mayores de edad: "+cantidadmayoresedad);
+console.log("# adultos mayores: "+cantidadadultosmayores);
+
+edadmasalta=edades[0];
+edadmasbaja=edades[0];
+for(let i=0; i<totaledades;i++)
+{
+if (edades[i]>edadmasalta)
+{edadmasalta= edades[i];}
+
+if (edades[i]<edadmasbaja)
+{edadmasbaja= edades[i];}
+
+suma_edades = parseInt(suma_edades) + parseInt(edades[i]);
+
+}
+promedioedad = suma_edades / totaledades;
+console.log("Edad más alta: "+edadmasalta);
+console.log("Edad más baja: "+edadmasbaja);
+console.log("Promedio de edades: "+promedioedad);
+
+
+    </script>
+</body>
+</html>

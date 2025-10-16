@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert CSS Tutorial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">CSS Mastery - Expert</h1>
+                <button class="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#css-in-js">CSS-in-JS</a></li>
+                    <li><a href="#performance">Performance</a></li>
+                    <li><a href="#preprocessors">Preprocessors</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="css-in-js" class="tutorial-section">
+            <h2>CSS-in-JS Concepts</h2>
+            <p>Write CSS in JavaScript for dynamic styling. This approach allows scoped styles and runtime theming.</p>
+            <div class="code-example">
+                <pre><code class="language-javascript">// Example CSS-in-JS concept (using styled-components syntax)
+const StyledButton = styled.button`
+    background: ${props => props.primary ? 'blue' : 'gray'};
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+`;</code></pre>
+                <button class="copy-btn" data-code="// Example CSS-in-JS concept (using styled-components syntax)\nconst StyledButton = styled.button`\n    background: ${props => props.primary ? 'blue' : 'gray'};\n    color: white;\n    border: none;\n    padding: 10px 20px;\n    border-radius: 4px;\n`;">Copy Code</button>
+            </div>
+            <div class="preview">
+                <button class="styled-btn">CSS-in-JS Button</button>
+            </div>
+            <p>Note: This is a conceptual demonstration. Actual CSS-in-JS requires JavaScript libraries.</p>
+        </section>
+
+        <section id="performance" class="tutorial-section">
+            <h2>Performance Optimizations</h2>
+            <p>Optimize CSS for faster loading and rendering. Use will-change for animations and minimize repaints.</p>
+            <div class="code-example">
+                <pre><code class="language-css">.optimized-element {
+    will-change: transform;
+    transform: translateZ(0); /* Hardware acceleration */
+}
+
+.optimized-element:hover {
+    transform: scale(1.05);
+}</code></pre>
+                <button class="copy-btn" data-code=".optimized-element {\n    will-change: transform;\n    transform: translateZ(0); /* Hardware acceleration */\n}\n\n.optimized-element:hover {\n    transform: scale(1.05);\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <div class="optimized-element">Optimized element</div>
+            </div>
+            <button class="toggle-btn" data-target=".optimized-element" data-class="optimized-element">Apply Optimization</button>
+        </section>
+
+        <section id="preprocessors" class="tutorial-section">
+            <h2>Preprocessors Integration</h2>
+            <p>Use preprocessors like SCSS/Sass for variables, nesting, mixins, and partials. Compile to CSS for production.</p>
+            <div class="code-example">
+                <pre><code class="language-scss">// SCSS Example
+$primary-color: #007bff;
+
+@mixin button-style {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+}
+
+.button {
+    @include button-style;
+    background-color: $primary-color;
+    color: white;
+
+    &:hover {
+        background-color: darken($primary-color, 10%);
+    }
+}</code></pre>
+                <button class="copy-btn" data-code="// SCSS Example\n$primary-color: #007bff;\n\n@mixin button-style {\n    padding: 10px 20px;\n    border: none;\n    border-radius: 4px;\n}\n\n.button {\n    @include button-style;\n    background-color: $primary-color;\n    color: white;\n\n    &:hover {\n        background-color: darken($primary-color, 10%);\n    }\n}">Copy Code</button>
+            </div>
+            <div class="preview">
+                <button class="scss-btn">SCSS Button</button>
+            </div>
+            <p>Note: This demonstrates SCSS concepts. Use tools like node-sass to compile SCSS to CSS.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 CSS Mastery. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="index.html">Back to Dashboard</a></li>
+                <li><a href="advanced.html">Previous: Advanced</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
